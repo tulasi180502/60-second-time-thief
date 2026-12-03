@@ -34,5 +34,5 @@ Progress is saved in the browser and on the device being used.
 
 ## Play the Game
 
-Coming soon!
+Click here to play Time Thief - (https://tulasi180502.github.io/60-second-time-thief/)
 
