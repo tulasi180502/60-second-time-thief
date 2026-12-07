@@ -37,5 +37,5 @@ Progress (coins, points, worlds, and friends) starts fresh each time the game is
 
 ## Play the Game
 
-Click here to play Time Thief: Coming soon!
+Click here to play Time Thief: [https://tulasi180502.github.io/60-second-time-thief/]
 
